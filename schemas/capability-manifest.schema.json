@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jaryan.dev/schemas/capability-manifest.schema.json",
+  "title": "JARYAN Capability Manifest",
+  "type": "object",
+  "required": ["id", "version", "name", "purpose", "operations", "permissions", "verification"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$"},
+    "version": {"type": "string"},
+    "name": {"type": "string"},
+    "purpose": {"type": "string"},
+    "operations": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "input_schema": {"type": ["string", "null"]},
+    "output_schema": {"type": ["string", "null"]},
+    "permissions": {"type": "array", "items": {"enum": ["L0", "L1", "L2"]}},
+    "risk_level": {"enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"]},
+    "providers": {"type": "array", "items": {"type": "string"}},
+    "runtime": {"type": "object"},
+    "resource_limits": {"type": "object"},
+    "verification": {"type": "object"},
+    "provenance": {"type": "object"},
+    "tests": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["PROPOSED", "IMPLEMENTED", "VERIFIED", "DEPRECATED"]}
+  },
+  "additionalProperties": true
+}

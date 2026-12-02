@@ -1,0 +1,19 @@
+{
+  "ontology_id": "JRY-ONTOLOGY-001",
+  "version": "0.1.0",
+  "status": "proposed",
+  "root": "JRY",
+  "node_types": ["principle","requirement","decision","capability","component","interface","workflow","work_unit","project","artifact","source","claim","test_case","evidence","risk","release","glossary_term"],
+  "relations": ["PART_OF","CHILD_OF","IMPLEMENTS","REALIZES","DEPENDS_ON","BLOCKED_BY","USES","CALLS","PROVIDES","EVIDENCED_BY","DERIVED_FROM","ASSERTED_IN","CONTRADICTS","SUPERSEDES","ALIAS_OF","RELATED_TO","INTEGRATES_WITH","VALIDATED_BY","TESTS","PRODUCES"],
+  "statuses": ["CANONICAL","PROPOSED","HISTORICAL","SUPERSEDED","UNVERIFIED","BLOCKED","PARTIAL","RETIRED"],
+  "evidence_classes": ["VERIFIED","REPORTED","INFERRED","PROPOSED","UNVERIFIED","NOT_RUN","BLOCKED","PARTIAL"],
+  "sensitivity": ["PUBLIC","INTERNAL","CONFIDENTIAL","RESTRICTED"],
+  "rules": {
+    "stable_ids": true,
+    "one_primary_parent": true,
+    "semantic_edges_require_provenance": true,
+    "integration_edges_require_approved_decision": true,
+    "superseded_nodes_are_retained": true,
+    "secrets_forbidden_in_public_export": true
+  }
+}
