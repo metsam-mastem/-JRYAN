@@ -1,6 +1,6 @@
 {
   "graph_id": "JRY-GRAPH-001",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "status": "conceptual_seed",
   "nodes": [
     {
@@ -86,6 +86,48 @@
       "type": "project",
       "title": "Experience Kit — independent capture and knowledge product",
       "status": "HISTORICAL"
+    },
+    {
+      "id": "JRY-PROJ-010",
+      "type": "project",
+      "title": "JARYAN Memory Forge — MCE candidate",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-PROJ-011",
+      "type": "project",
+      "title": "JARYAN Skill OS v1.0",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-PROJ-012",
+      "type": "project",
+      "title": "JARYAN Multiplatform Tools Atlas v0.2.0",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "SXC-ROOT",
+      "type": "project",
+      "title": "JARYAN SxC — independent semantic carrier research",
+      "status": "HISTORICAL"
+    },
+    {
+      "id": "HCE-PACKAGE-2.1.0",
+      "type": "artifact",
+      "title": "HCE Master Package v2.1.0 enforcement starter",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-PILOT-DATA-INFRA-0.2",
+      "type": "artifact",
+      "title": "Data Infrastructure partial pilot bundle",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-PILOT-KNOWLEDGE-LANGUAGE-0.2",
+      "type": "artifact",
+      "title": "Knowledge Language partial pilot bundle",
+      "status": "PARTIAL"
     }
   ],
   "edges": [
@@ -208,6 +250,66 @@
       "status": "PROPOSED",
       "source_refs": [
         "JARYAN_Enterprise_Fusion_v0.4.0.zip indexed README and ARCHITECTURE.md"
+      ]
+    },
+    {
+      "edge_id": "E013",
+      "from": "JRY-PROJ-010",
+      "relation": "RELATED_TO",
+      "to": "JRY-LAYER-BANKE",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN-Memory-Forge-Engineering-Pack/specs/MCE.md"
+      ]
+    },
+    {
+      "edge_id": "E014",
+      "from": "JRY-PROJ-011",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN_SKILL_OS_v1_0/docs/ARCHITECTURE.md"
+      ]
+    },
+    {
+      "edge_id": "E015",
+      "from": "JRY-PROJ-012",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN_Multiplatform_Tools_Atlas_v0.2.0/README.md"
+      ]
+    },
+    {
+      "edge_id": "E016",
+      "from": "SXC-ROOT",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "BOUNDARY_ONLY",
+      "source_refs": [
+        "JARYAN-SxC-Semantic-Compression-Carrier-v0.1/docs/HANDOFF.md"
+      ]
+    },
+    {
+      "edge_id": "E017",
+      "from": "HCE-PACKAGE-2.1.0",
+      "relation": "RELATED_TO",
+      "to": "JRY-STD-HCE",
+      "status": "PROPOSED",
+      "source_refs": [
+        "HCE_Master_Package_v2.1.0/MANIFEST.json"
+      ]
+    },
+    {
+      "edge_id": "E018",
+      "from": "EXP-KIT-ROOT",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "BOUNDARY_ONLY",
+      "source_refs": [
+        "JARYAN_ALL_PROJECTS_CONTEXT_HANDOFF.md"
       ]
     }
   ]
