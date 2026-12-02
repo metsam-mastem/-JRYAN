@@ -1,34 +1,39 @@
 {
-  "manifest_version": "0.2.0",
+  "manifest_version": "0.3.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
   "repository_role": "curated knowledge and engineering documentation; runtime identity unresolved",
   "visibility": "public",
-  "ingestion_status": "EXPANDED_CURATED_BATCH",
+  "ingestion_status": "EXPANDED_CURATED_BATCH_WITH_RECOVERED_SOURCE_ARCHIVES",
   "created_at": "2026-12-03",
   "sources": [
     "current-conversation",
     "personal-context-retrieval",
-    "JARYAN_ALL_PROJECTS_CONTEXT_HANDOFF.md@2026-10-04",
-    "AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md@2026-09-21",
-    "AIR_JARYAN_BANKE_Master_Knowledge_Pack_v0.1.md@2026-09-21",
-    "JARYAN_FullStack_Agent_Operating_Manual_1.0_FA.md@2026-10-10",
-    "05_FORGE_BLUEPRINT.md@2026-10-14",
+    "JARYAN_ALL_PROJECTS_CONTEXT_HANDOFF.md",
+    "AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md",
+    "AIR_JARYAN_BANKE_Master_Knowledge_Pack_v0.1.md",
+    "JARYAN_FullStack_Agent_Operating_Manual_1.0_FA.md",
+    "05_FORGE_BLUEPRINT.md",
     "LAYERED_REFERENCE_ARCHITECTURE.md",
-    "JARYAN_Handbook_v0.1.0.pdf@2026-10-26",
-    "DEPLOYMENT_NOTES.md@2026-10-26",
-    "BUILD_REPORT.md@2026-10-15",
-    "GATE_REVIEW.md@2026-11-01",
+    "JARYAN_Handbook_v0.1.0.pdf",
+    "DEPLOYMENT_NOTES.md",
+    "BUILD_REPORT.md",
+    "GATE_REVIEW.md",
     "HCE_Master_Reference_v2.0.0.md",
     "02_PRODUCTOS_CAPABILITY_MAP.md",
     "jaryan_fileforge.py",
     "JARYAN_Universal_Workbench_0.1.0.sha256",
-    "ACCEPTANCE-REPORT.md (JARYAN 3D Workbench)",
-    "index(7).html (3D Workbench snapshot)",
-    "REPOSITORY_AND_PROJECT_RECOVERY_CATALOG.json (reviewed for boundaries; raw excluded)",
-    "JARYAN ZERO reported historical context",
-    "Character Studio SHA256 listing"
+    "03_JARYAN_V8.zip (444 entries; ZIP integrity PASS)",
+    "JARYAN_Universal_Workbench_0.1.0.zip (71 entries; SHA-256 verified against historical listing; ZIP integrity PASS)",
+    "JARYAN_V8_Master_Integration_Bundle_0.1.0.zip (29 entries; verifier PASS; 9 tests PASS)",
+    "JARYAN_V8_Canonical_Repository_Staging_0.1.0.zip (263 entries; ZIP integrity PASS)",
+    "JARYAN_ZERO_v0.1.0.zip and v0.2.0.zip (ZIP integrity PASS)",
+    "JARYAN_3D_Workbench_0.1.1.zip (13 entries; ZIP integrity PASS)",
+    "JARYAN-Capture-Workbench-V1-Full-Handoff-2026-10-07.zip (46 entries; ZIP integrity PASS)",
+    "JARYAN-Character-Studio-Lab-Alpha-Bundle-Pack.zip (5 entries; ZIP integrity PASS)",
+    "ACCEPTANCE-REPORT.md",
+    "REPOSITORY_AND_PROJECT_RECOVERY_CATALOG.json (reviewed for boundaries; raw excluded)"
   ],
   "new_documents": [
     "docs/canonical/PROJECT_CHARTER_v0.2.0.md",
@@ -45,6 +50,13 @@
     "docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md",
     "docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md"
   ],
+  "verification": {
+    "workbench_0.1.0_node_tests": "PASS 8/8",
+    "master_integration_bundle_verifier": "PASS",
+    "master_integration_bundle_python_tests": "PASS 9/9",
+    "recovered_zip_integrity": "PASS for all listed packages",
+    "latest_github_actions": "SUCCESS on head ea75e3d79783921b76db66872d5f1518593935be; rerun required after subsequent documentation updates"
+  },
   "evidence_labels": [
     "VERIFIED",
     "REPORTED",
@@ -65,9 +77,11 @@
   "limitations": [
     "Not an exhaustive export of every ChatGPT conversation or Library artifact.",
     "Historical implementation claims are not automatically current.",
-    "No application runtime code was implemented in this ingestion.",
+    "No application runtime code was implemented in this documentation ingestion.",
     "Graph and vector architecture are specifications/seed data; no production graph or vector database is deployed.",
-    "Prototype ZIP contents, checksums and licenses remain to be independently inspected.",
+    "JARYAN ZERO, 3D Workbench and Capture Workbench runtime/device acceptance remains NOT RUN.",
+    "Character Studio nested package hashes, licenses and builds remain pending.",
+    "JARYAN V8 8.0.0 ZIP raw bytes could not be materialized in this pass.",
     "Repository identity as runtime source is unresolved."
   ]
 }
