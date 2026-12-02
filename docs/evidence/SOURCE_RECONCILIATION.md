@@ -58,3 +58,25 @@ A newer timestamp does not automatically make a source authoritative. Resolve by
 10. Retrieve exact FileForge source/tests and inspect security, file handling, CLI and packaging.
 11. Inspect SAT/acceptance matrix and pass/fail report; determine exact project ownership.
 12. Keep raw account recovery data, credentials and unrelated project secrets out of the public repository.
+
+
+## Recovery Batch 03 — additional source packages
+| Artifact | Evidence | Reconciled interpretation | State |
+|---|---|---|---|
+| JARYAN Memory Forge Engineering Pack | 29-entry ZIP; 3 JSON parse checks; inspected Kotlin/Gradle source | Candidate memory-ingestion/compiler module | ZIP and JSON PASS; Android picker callback not connected; build/device NOT RUN |
+| JARYAN Skill OS v1.0 | 67-entry ZIP; registry, CLI, templates and skills | Portable capability/skill workflow layer | ZIP PASS; validator PASS; route PASS; handoff validation PASS |
+| JARYAN Multiplatform Tools Atlas v0.2.0 | 18-entry ZIP; JSON data, HTML/JS and audit | Tool discovery/integration feasibility seed catalog | ZIP PASS; JSON/JS PASS; browser/device E2E NOT RUN |
+| JARYAN SxC v0.1 | 12-entry ZIP; carrier spec, metrics, security and research docs | Independent semantic compression/carrier research root | ZIP PASS; no production implementation; no integration approved |
+| HCE Master Package v2.1.0 | 12-entry ZIP and MANIFEST.json | HCE docs/skill and enforcement starter | ZIP PASS; 11/11 manifest hashes match; scanner self-matches regex markers; not installed/benchmarked |
+| Experience Kit Beta/Gamma archive | 105-entry ZIP, 4 nested ZIPs, source/docs | Independent local-first capture/knowledge product lineage | Outer/nested ZIP PASS; JS 7/7 syntax PASS; XML 2/2 PASS; JSON 4/4 PASS; Gamma compile PASS; test_gamma PASS; test_v09 PASS; end_to_end TIMEOUT; Android build/device NOT RUN |
+| DATA_INFRA pilot bundle | 8-entry ZIP and manifest | Partial asset/preview pilot only | ZIP PASS; PARTIAL_PILOT |
+| KNOWLEDGE_LANGUAGE pilot bundle | 8-entry ZIP and manifest | Partial glossary/preview pilot only | ZIP PASS; PARTIAL_PILOT |
+
+### Interpretation notes
+- Memory Forge is a candidate for the BANKE ingestion/compiler layer, but its Android file-picker button does not launch the intent in the recovered source; this is a concrete implementation gap.
+- Skill OS may provide a reusable workflow/skill layer, but it does not itself constitute an integrated runtime or model training.
+- Multiplatform Tools Atlas is a curated discovery seed, not a live/continuously refreshed registry.
+- HCE Master Package is a starter; its scanner and manifest checker need project-specific hardening.
+- SxC is independent research and must not be silently merged into JARYAN core.
+- Experience Kit remains an independent project. DØP's adapter is only a proposed interface; no integration is proven.
+- The Gamma end_to_end.py run timed out; this is not a PASS and not necessarily a code failure until diagnosed.
