@@ -1,5 +1,5 @@
 {
-  "manifest_version": "0.5.0",
+  "manifest_version": "0.6.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
@@ -56,7 +56,8 @@
     "docs/operations/KNOWLEDGE_GOVERNANCE_AND_LIFECYCLE.md",
     "docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md",
     "docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md",
-    "docs/evidence/RECOVERY_BATCH_2026-12-03-02.md"
+    "docs/evidence/RECOVERY_BATCH_2026-12-03-02.md",
+    "docs/canonical/PROJECT_CHARTER_v0.3.0.md"
   ],
   "verification": {
     "workbench_0.1.0_node_tests": "PASS 8/8",
@@ -66,7 +67,7 @@
     "character_studio_nested_sha256": "PASS for 3/3 nested ZIPs",
     "selected_recovered_zip_integrity": "PASS",
     "local_git_recovery_fsck": "PASS; one commit, no remote",
-    "latest_github_actions": "SUCCESS run #52 on commit 07ab3fa697bdd764a8f2e5a0d82f58e0fddb98b7; rerun required after this manifest update",
+    "latest_github_actions": "SUCCESS run #71 on commit 4df526ea6cd62f0babe4979c6f1fa946d9d6d588; new run required after this manifest/README update",
     "dop_0_1_1_browser_smoke": "PASS 29/29; 9 responsive widths; zero console/page errors",
     "dop_0_1_1_javascript_syntax": "PASS",
     "multi_app_commander_bundle_verifier": "PASS; 43 files hashed",
@@ -103,6 +104,7 @@
     "Independence Core and Enterprise Fusion raw bytes were unavailable; indexed descriptions are not build/test evidence.",
     "JARYAN V8 8.0.0 artifact metadata is known but source contents and lineage remain UNKNOWN.",
     "DØP Experience Kit adapter is a proposal only; no live integration.",
-    "Multi-App Commander is a separately packaged vertical slice; integration into canonical V8 is not approved."
+    "Multi-App Commander is a separately packaged vertical slice; integration into canonical V8 is not approved.",
+    "Charter v0.3.0 is structurally complete; owner ratification is pending."
   ]
 }
