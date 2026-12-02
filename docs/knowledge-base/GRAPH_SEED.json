@@ -1,0 +1,25 @@
+{
+  "graph_id": "JRY-GRAPH-001",
+  "version": "0.1.0",
+  "status": "conceptual_seed",
+  "nodes": [
+    {"id":"JRY-PROJ-001","type":"project","title":"JARYAN V8 — Universal Workbench","status":"CANONICAL"},
+    {"id":"JRY-LAYER-AIR","type":"component","title":"AIR Experience Layer","status":"PROPOSED"},
+    {"id":"JRY-LAYER-BANKE","type":"component","title":"BANKE Knowledge Infrastructure","status":"PROPOSED"},
+    {"id":"JRY-DNA-001","type":"principle","title":"JARYAN Design DNA","status":"PROPOSED"},
+    {"id":"JRY-STD-HCE","type":"artifact","title":"HCE Engineering Standard","status":"CANONICAL"},
+    {"id":"JRY-CAP-LOOP","type":"capability","title":"Capability & Execution Loop","status":"PROPOSED"},
+    {"id":"JRY-WU-PRIMITIVE","type":"work_unit","title":"Bounded Work Unit","status":"CANONICAL"},
+    {"id":"JRY-EVIDENCE-LEDGER","type":"evidence","title":"Evidence Ledger","status":"CANONICAL"},
+    {"id":"SAEQE-ROOT","type":"project","title":"SAEQE independent project","status":"CANONICAL"}
+  ],
+  "edges": [
+    {"edge_id":"E001","from":"JRY-LAYER-AIR","relation":"PROVIDES","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"]},
+    {"edge_id":"E002","from":"JRY-LAYER-BANKE","relation":"PROVIDES","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"]},
+    {"edge_id":"E003","from":"JRY-DNA-001","relation":"RELATED_TO","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["JARYAN project context"]},
+    {"edge_id":"E004","from":"JRY-STD-HCE","relation":"VALIDATED_BY","to":"JRY-CAP-LOOP","status":"PROPOSED","source_refs":["HCE_Master_Reference_v2.0.0.md"]},
+    {"edge_id":"E005","from":"JRY-CAP-LOOP","relation":"USES","to":"JRY-WU-PRIMITIVE","status":"PROPOSED","source_refs":["Capability & Execution Loop"]},
+    {"edge_id":"E006","from":"JRY-WU-PRIMITIVE","relation":"PRODUCES","to":"JRY-EVIDENCE-LEDGER","status":"PROPOSED","source_refs":["WORK_UNIT_PROTOCOL.md"]},
+    {"edge_id":"E007","from":"SAEQE-ROOT","relation":"RELATED_TO","to":"JRY-PROJ-001","status":"BOUNDARY_ONLY","source_refs":["PROJECT_CHARTER_v0.2.0.md"]}
+  ]
+}
