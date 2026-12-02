@@ -17,10 +17,11 @@
 - [Architecture](docs/architecture/REFERENCE_ARCHITECTURE.md)
 - [Capability & Execution Loop](docs/architecture/CAPABILITY_EXECUTION_LOOP.md)
 - [Operating Principles](docs/canonical/OPERATING_PRINCIPLES.md)
-- [Project Passports](docs/projects/PROJECT_PASSPORTS.md)
+- [Project Passports](docs/projects/PROJECT_PASSPORTS.md) — includes DØP, Commander, Independence Core and Enterprise Fusion
 - [Portfolio Map](docs/projects/PROJECT_PORTFOLIO_MAP.md)
 - [Source Register](docs/evidence/SOURCE_REGISTER.md)
 - [Source Reconciliation](docs/evidence/SOURCE_RECONCILIATION.md)
+- [Recovery Batch 02 — 2026-12-03](docs/evidence/RECOVERY_BATCH_2026-12-03-02.md)
 - [Ingestion Coverage](docs/evidence/INGESTION_COVERAGE.md)
 - [Knowledge Completion Roadmap](docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md)
 - [Release and Archive Standard](docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md)
