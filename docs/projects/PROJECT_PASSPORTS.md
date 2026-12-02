@@ -1,5 +1,5 @@
 # Project Passports and Portfolio Boundaries
-**ID:** JRY-PORTFOLIO-PASSPORTS-001 · **Version:** 0.4.0
+**ID:** JRY-PORTFOLIO-PASSPORTS-001 · **Version:** 0.5.0
 
 ## Portfolio policy
 A passport is the identity record for one project or independently versioned module. It prevents names, source repositories, artifacts and historical claims from being conflated. Recovered code is not automatically canonical or production-ready.
