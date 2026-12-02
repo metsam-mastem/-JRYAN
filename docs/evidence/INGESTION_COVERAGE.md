@@ -35,3 +35,20 @@
 
 ## Search coverage limits
 Library semantic search returns ranked matches, not a complete inventory. This batch is a significant expansion, not an exhaustive export of all conversations or Library artifacts. No claim of full account archival is made. Each remaining item is tracked in `SOURCE_RECONCILIATION.md` and project passports.
+
+
+## Recovery Batch 02 — 2026-12-03
+- DØP 0.1.1 source handoff: 34 entries; ZIP integrity PASS; JS syntax PASS; browser smoke 29/29 PASS; responsive checks at nine widths; no console/page errors.
+- Multi-App Commander 0.1.0 vertical slice: 67 entries; ZIP integrity PASS; embedded V8 bundle verifier PASS; focused core tests 12/12 PASS.
+- Independence Core 0.2 and Enterprise Fusion 0.4.0: metadata and indexed documentation inspected; raw-byte access denied, so no fresh archive/build/test claim.
+- V8 Universal Workbench 8.0.0: Library metadata confirms a 129,047-byte artifact; raw bytes unavailable; contents and lineage UNKNOWN.
+- Added Recovery Batch 02 evidence, expanded passports, graph seed nodes/edges and manifest records.
+
+## Remaining high-priority recovery
+1. Obtain authorized raw bytes for V8 8.0.0, Independence Core and Enterprise Fusion.
+2. Compare duplicate/later DOP, Capture Workbench, Character Studio and 0.1.x–0.8 hardening archives.
+3. Recover and inspect complete Experience Kit source lineage; DØP contract is not an integration.
+4. Confirm canonical runtime repository identity and reconcile local Git, staging ZIP and remote refs.
+5. Keep unrelated project archives and sensitive recovery/account data outside the public JARYAN repository.
+
+Search coverage remains ranked/partial; the library inventory is not proof that all prior conversations or every artifact has been exported.
