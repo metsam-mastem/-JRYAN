@@ -1,10 +1,11 @@
 {
-  "manifest_version": "0.1.1",
+  "manifest_version": "0.2.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
+  "repository_role": "curated knowledge and engineering documentation; runtime identity unresolved",
   "visibility": "public",
-  "ingestion_status": "CURATED_INITIAL_AND_FOLLOWUP_BATCH",
+  "ingestion_status": "EXPANDED_CURATED_BATCH",
   "created_at": "2026-12-03",
   "sources": [
     "current-conversation",
@@ -22,9 +23,38 @@
     "HCE_Master_Reference_v2.0.0.md",
     "02_PRODUCTOS_CAPABILITY_MAP.md",
     "jaryan_fileforge.py",
-    "JARYAN_Universal_Workbench_0.1.0.sha256"
+    "JARYAN_Universal_Workbench_0.1.0.sha256",
+    "ACCEPTANCE-REPORT.md (JARYAN 3D Workbench)",
+    "index(7).html (3D Workbench snapshot)",
+    "REPOSITORY_AND_PROJECT_RECOVERY_CATALOG.json (reviewed for boundaries; raw excluded)",
+    "JARYAN ZERO reported historical context",
+    "Character Studio SHA256 listing"
   ],
-  "evidence_labels": ["VERIFIED", "REPORTED", "INFERRED", "PROPOSED", "UNVERIFIED", "NOT_RUN", "BLOCKED", "PARTIAL"],
+  "new_documents": [
+    "docs/canonical/PROJECT_CHARTER_v0.2.0.md",
+    "docs/knowledge-base/KNOWLEDGE_FOREST.md",
+    "docs/knowledge-base/KNOWLEDGE_TREE.md",
+    "docs/knowledge-base/KNOWLEDGE_GRAPH.md",
+    "docs/knowledge-base/ONTOLOGY.json",
+    "docs/knowledge-base/GRAPH_SEED.json",
+    "docs/knowledge-base/SEMANTIC_RETRIEVAL_AND_VECTOR_INDEX.md",
+    "docs/knowledge-base/DOCUMENT_UNIT_AND_METADATA_STANDARD.md",
+    "docs/evidence/SOURCE_RECONCILIATION.md",
+    "docs/projects/PROJECT_PASSPORTS.md",
+    "docs/operations/KNOWLEDGE_GOVERNANCE_AND_LIFECYCLE.md",
+    "docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md",
+    "docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md"
+  ],
+  "evidence_labels": [
+    "VERIFIED",
+    "REPORTED",
+    "INFERRED",
+    "PROPOSED",
+    "UNVERIFIED",
+    "NOT_RUN",
+    "BLOCKED",
+    "PARTIAL"
+  ],
   "privacy_policy": {
     "exclude_credentials": true,
     "exclude_private_keys_tokens_passwords": true,
@@ -35,6 +65,9 @@
   "limitations": [
     "Not an exhaustive export of every ChatGPT conversation or Library artifact.",
     "Historical implementation claims are not automatically current.",
-    "No application runtime code was implemented in this ingestion."
+    "No application runtime code was implemented in this ingestion.",
+    "Graph and vector architecture are specifications/seed data; no production graph or vector database is deployed.",
+    "Prototype ZIP contents, checksums and licenses remain to be independently inspected.",
+    "Repository identity as runtime source is unresolved."
   ]
 }
