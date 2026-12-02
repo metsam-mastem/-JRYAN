@@ -24,6 +24,7 @@
 - [Source Register](docs/evidence/SOURCE_REGISTER.md)
 - [Source Reconciliation](docs/evidence/SOURCE_RECONCILIATION.md)
 - [Recovery Batch 02 — 2026-12-03](docs/evidence/RECOVERY_BATCH_2026-12-03-02.md)
+- [Recovery Batch 03 — 2026-12-03](docs/evidence/RECOVERY_BATCH_2026-12-03-03.md)
 - [Ingestion Coverage](docs/evidence/INGESTION_COVERAGE.md)
 - [Knowledge Completion Roadmap](docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md)
 - [Release and Archive Standard](docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md)
