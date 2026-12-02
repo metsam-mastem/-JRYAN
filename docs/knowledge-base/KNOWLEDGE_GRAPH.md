@@ -1,5 +1,5 @@
 # JARYAN Knowledge Graph
-**ID:** JRY-KB-GRAPH-001 · **Version:** 0.1.0 · **Status:** Graph contract and seed model
+**ID:** JRY-KB-GRAPH-001 · **Version:** 0.2.0 · **Status:** Graph contract and seed model
 
 ## Graph model
 A directed, typed, provenance-aware multigraph. Nodes represent durable knowledge objects; edges represent explicit relationships. The graph supplements the tree: one primary parent per node, many semantic edges.
@@ -44,3 +44,22 @@ Reject dangling endpoints, unknown relation types, unproven integration edges, s
 - Which artifacts are affected by schema version change?
 - What has superseded this document?
 - Which project roots depend on a shared adapter?
+
+
+## Current seed coverage
+The accompanying `GRAPH_SEED.json` now includes the initial V8 direction, AIR/BANKE layers, HCE, Work Unit, Evidence Ledger, and the recovered DØP, Multi-App Commander, Independence Core, Enterprise Fusion and Experience Kit project identities.
+
+These relationships are intentionally conservative:
+- DØP is related to the JARYAN experience ecosystem; its Experience Kit interface remains a proposal, not a live integration.
+- Multi-App Commander is related to V8 as a separately packaged vertical slice; integration is not approved.
+- Independence Core is a runtime candidate related to V8; it is not declared canonical.
+- Enterprise Fusion is a JARYAN-family platform prototype; no code merge is asserted.
+- Experience Kit remains an independent project root.
+
+## Graph integrity rules
+1. Every edge must use relation vocabulary from `ONTOLOGY.json`.
+2. Every semantic edge must cite one or more source references.
+3. `INTEGRATES_WITH` requires an approved decision record; use `RELATED_TO` for unapproved adjacency.
+4. A project can be in the same family without being the same deployable or repository.
+5. Node status and evidence class are different dimensions. A partial prototype can have verified source-level tests while remaining non-production.
+6. The JSON seed is a graph interchange seed, not a deployed graph database.
