@@ -1,5 +1,5 @@
 # JARYAN Knowledge Graph
-**ID:** JRY-KB-GRAPH-001 · **Version:** 0.2.0 · **Status:** Graph contract and seed model
+**ID:** JRY-KB-GRAPH-001 · **Version:** 0.3.0 · **Status:** Graph contract and seed model
 
 ## Graph model
 A directed, typed, provenance-aware multigraph. Nodes represent durable knowledge objects; edges represent explicit relationships. The graph supplements the tree: one primary parent per node, many semantic edges.
@@ -63,3 +63,18 @@ These relationships are intentionally conservative:
 4. A project can be in the same family without being the same deployable or repository.
 5. Node status and evidence class are different dimensions. A partial prototype can have verified source-level tests while remaining non-production.
 6. The JSON seed is a graph interchange seed, not a deployed graph database.
+
+
+## Recovery Batch 03 graph coverage
+The seed now includes Memory Forge (candidate MCE), Skill OS, Multiplatform Tools Atlas, SxC as an independent research root, HCE Master Package 2.1.0, Experience Kit and two partial pilot artifacts.
+
+The graph uses conservative RELATED_TO edges for adjacency. No INTEGRATES_WITH edge has been approved. The SxC and Experience Kit nodes remain distinct project roots. Their proximity in the JARYAN ecosystem is not permission to merge repositories or release lifecycles.
+
+## Graph validation snapshot
+The 0.3.0 seed contains 21 nodes and 18 edges. Validation must check:
+- unique node IDs;
+- every edge endpoint exists;
+- every relation is declared in ONTOLOGY.json;
+- every semantic edge has source_refs;
+- statuses belong to the controlled status vocabulary;
+- integration edges require a separate approved ADR.
