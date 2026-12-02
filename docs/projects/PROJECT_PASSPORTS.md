@@ -103,3 +103,59 @@ JARYAN V8 Universal Workbench 8.0.0 ZIP exists in Library metadata (129,047 byte
 
 ## Passport update requirements
 Include stable ID, owner, canonical repository, artifact version/hash, dependencies, license, source provenance, evidence state, tests, known limitations, integration edges and next acceptance gate. Never promote a candidate to canonical without an explicit decision record.
+
+
+### JARYAN Memory Forge Engineering Pack
+- **Project ID:** JRY-PROJ-010
+- **Role:** Knowledge-ingestion and memory-compilation engine candidate.
+- **Recovered:** JARYAN-Memory-Forge-Engineering-Pack.zip (29 entries; ZIP integrity PASS).
+- **Verified:** three JSON documents parse successfully.
+- **Architecture:** source register → fingerprint/classify → extract → normalize → records → provenance/certainty → validate → compile memory/context packs → research gaps.
+- **Critical defect in current Android skeleton:** Choose files creates ACTION_OPEN_DOCUMENT but does not launch the intent; no file ingestion is actually connected.
+- **Not verified:** Gradle build, parser pipeline, persistent Room storage, graph/vector retrieval, Android device QA.
+- **Next gate:** implement picker launch and deterministic import pipeline; test raw preservation, provenance, export/restore and Android build.
+
+### JARYAN Skill OS v1.0
+- **Project ID:** JRY-PROJ-011
+- **Role:** Portable skills, capability routing and project execution workflow layer.
+- **Recovered:** JARYAN_SKILL_OS_v1_0.zip (67 entries; ZIP integrity PASS).
+- **Verified:** registry contains 20 skills; validator PASS; route command returned two relevant skills; example handoff validation PASS.
+- **Boundary:** local workflow toolkit; not model retraining and not proof of an integrated JARYAN runtime.
+- **Next gate:** version registry schema; add automated tests for routing determinism, missing skill files, handoff completeness, package restore and regression.
+
+### JARYAN Multiplatform Tools Atlas v0.2.0
+- **Project ID:** JRY-PROJ-012
+- **Role:** Software/tool discovery and integration feasibility catalog.
+- **Recovered:** JARYAN_Multiplatform_Tools_Atlas_v0.2.0.zip (18 entries; ZIP integrity PASS).
+- **Verified:** nine JSON files parse; service worker and embedded app JavaScript syntax PASS.
+- **Dataset:** 54 app families, 37 taxonomy nodes, 62 source rows, 12 integration patterns, 9 roadmap gates and 8 ideas.
+- **Limitations:** curated seed, not exhaustive; browser E2E, physical device, public deployment and Airtable writes NOT RUN/BLOCKED.
+- **Next gate:** refresh source and pricing evidence; add schema validation, browser accessibility/E2E and data freshness controls.
+
+### JARYAN SxC — Semantic Compression & Carrier
+- **Project ID:** SXC-ROOT
+- **Role:** Independent research/engineering project; not a JARYAN runtime module.
+- **Recovered:** JARYAN-SxC-Semantic-Compression-Carrier-v0.1.zip (12 entries; ZIP integrity PASS).
+- **Status:** conceptual specification for EXACT, PERCEPTUAL and SEMANTIC_GENERATIVE modes; no production implementation or universal 1GB→1KB claim.
+- **Next gate:** implement a deterministic text proof, publish benchmark assumptions and reconstruction verification before any integration proposal.
+
+### Experience Kit — Beta/Gamma source lineage
+- **Project ID:** EXP-KIT-ROOT
+- **Role:** Independent local-first capture and knowledge product.
+- **Recovered:** 04_EXPERIENCE_KIT.zip (105 entries; outer and four nested ZIPs integrity PASS).
+- **Static verification:** seven JavaScript files syntax PASS; two Android manifests XML PASS; four PWA/package JSON files parse PASS.
+- **Gamma backend:** compileall PASS; test_gamma.py PASS; test_v09.py PASS; end_to_end.py timed out (BLOCKED/TIMEOUT).
+- **Release status:** Gamma source bundle is a handoff candidate; APK build and Xiaomi device QA NOT RUN; release gate remains closed.
+- **Next gate:** run Android build, actual file/camera/microphone/notification/persistence/backup tests on target hardware; resolve end-to-end timeout.
+
+### HCE Master Package v2.1.0
+- **Artifact ID:** HCE-PACKAGE-2.1.0
+- **Role:** HCE documentation, skill and enforcement starter.
+- **Recovered:** HCE_Master_Package_v2.1.0.zip (12 entries; ZIP integrity PASS).
+- **Verified:** 11/11 manifest SHA-256 values match.
+- **Limitations:** placeholder scanner self-matches its own regex patterns; manifest checker expects a required_files format distinct from MANIFEST.json; package explicitly says it is not installed or benchmarked.
+- **Next gate:** exclude scanner self-source, add schema validator and project-specific build/test gates.
+
+### Partial pilot bundles
+- **Artifact IDs:** JRY-PILOT-DATA-INFRA-0.2 and JRY-PILOT-KNOWLEDGE-LANGUAGE-0.2
+- **State:** each ZIP integrity PASS; each manifest explicitly labels PARTIAL_PILOT; do not describe as complete products.
