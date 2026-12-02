@@ -1,25 +1,214 @@
 {
   "graph_id": "JRY-GRAPH-001",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "conceptual_seed",
   "nodes": [
-    {"id":"JRY-PROJ-001","type":"project","title":"JARYAN V8 — Universal Workbench","status":"CANONICAL"},
-    {"id":"JRY-LAYER-AIR","type":"component","title":"AIR Experience Layer","status":"PROPOSED"},
-    {"id":"JRY-LAYER-BANKE","type":"component","title":"BANKE Knowledge Infrastructure","status":"PROPOSED"},
-    {"id":"JRY-DNA-001","type":"principle","title":"JARYAN Design DNA","status":"PROPOSED"},
-    {"id":"JRY-STD-HCE","type":"artifact","title":"HCE Engineering Standard","status":"CANONICAL"},
-    {"id":"JRY-CAP-LOOP","type":"capability","title":"Capability & Execution Loop","status":"PROPOSED"},
-    {"id":"JRY-WU-PRIMITIVE","type":"work_unit","title":"Bounded Work Unit","status":"CANONICAL"},
-    {"id":"JRY-EVIDENCE-LEDGER","type":"evidence","title":"Evidence Ledger","status":"CANONICAL"},
-    {"id":"SAEQE-ROOT","type":"project","title":"SAEQE independent project","status":"CANONICAL"}
+    {
+      "id": "JRY-PROJ-001",
+      "type": "project",
+      "title": "JARYAN V8 — Universal Workbench",
+      "status": "CANONICAL"
+    },
+    {
+      "id": "JRY-LAYER-AIR",
+      "type": "component",
+      "title": "AIR Experience Layer",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "JRY-LAYER-BANKE",
+      "type": "component",
+      "title": "BANKE Knowledge Infrastructure",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "JRY-DNA-001",
+      "type": "principle",
+      "title": "JARYAN Design DNA",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "JRY-STD-HCE",
+      "type": "artifact",
+      "title": "HCE Engineering Standard",
+      "status": "CANONICAL"
+    },
+    {
+      "id": "JRY-CAP-LOOP",
+      "type": "capability",
+      "title": "Capability & Execution Loop",
+      "status": "PROPOSED"
+    },
+    {
+      "id": "JRY-WU-PRIMITIVE",
+      "type": "work_unit",
+      "title": "Bounded Work Unit",
+      "status": "CANONICAL"
+    },
+    {
+      "id": "JRY-EVIDENCE-LEDGER",
+      "type": "evidence",
+      "title": "Evidence Ledger",
+      "status": "CANONICAL"
+    },
+    {
+      "id": "SAEQE-ROOT",
+      "type": "project",
+      "title": "SAEQE independent project",
+      "status": "CANONICAL"
+    },
+    {
+      "id": "JRY-PROJ-007",
+      "type": "project",
+      "title": "DØP — Living Intelligence Companion",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-MOD-001",
+      "type": "component",
+      "title": "JARYAN Multi-App Commander",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "JRY-PROJ-008",
+      "type": "project",
+      "title": "JARYAN Independence Core",
+      "status": "UNVERIFIED"
+    },
+    {
+      "id": "JRY-PROJ-009",
+      "type": "project",
+      "title": "JARYAN Enterprise Fusion",
+      "status": "PARTIAL"
+    },
+    {
+      "id": "EXP-KIT-ROOT",
+      "type": "project",
+      "title": "Experience Kit — independent capture and knowledge product",
+      "status": "HISTORICAL"
+    }
   ],
   "edges": [
-    {"edge_id":"E001","from":"JRY-LAYER-AIR","relation":"PROVIDES","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"]},
-    {"edge_id":"E002","from":"JRY-LAYER-BANKE","relation":"PROVIDES","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"]},
-    {"edge_id":"E003","from":"JRY-DNA-001","relation":"RELATED_TO","to":"JRY-PROJ-001","status":"PROPOSED","source_refs":["JARYAN project context"]},
-    {"edge_id":"E004","from":"JRY-STD-HCE","relation":"VALIDATED_BY","to":"JRY-CAP-LOOP","status":"PROPOSED","source_refs":["HCE_Master_Reference_v2.0.0.md"]},
-    {"edge_id":"E005","from":"JRY-CAP-LOOP","relation":"USES","to":"JRY-WU-PRIMITIVE","status":"PROPOSED","source_refs":["Capability & Execution Loop"]},
-    {"edge_id":"E006","from":"JRY-WU-PRIMITIVE","relation":"PRODUCES","to":"JRY-EVIDENCE-LEDGER","status":"PROPOSED","source_refs":["WORK_UNIT_PROTOCOL.md"]},
-    {"edge_id":"E007","from":"SAEQE-ROOT","relation":"RELATED_TO","to":"JRY-PROJ-001","status":"BOUNDARY_ONLY","source_refs":["PROJECT_CHARTER_v0.2.0.md"]}
+    {
+      "edge_id": "E001",
+      "from": "JRY-LAYER-AIR",
+      "relation": "PROVIDES",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"
+      ]
+    },
+    {
+      "edge_id": "E002",
+      "from": "JRY-LAYER-BANKE",
+      "relation": "PROVIDES",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "AIR_BANKE_JARYAN_LIVING_SYSTEM_v1.0.md"
+      ]
+    },
+    {
+      "edge_id": "E003",
+      "from": "JRY-DNA-001",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN project context"
+      ]
+    },
+    {
+      "edge_id": "E004",
+      "from": "JRY-STD-HCE",
+      "relation": "VALIDATED_BY",
+      "to": "JRY-CAP-LOOP",
+      "status": "PROPOSED",
+      "source_refs": [
+        "HCE_Master_Reference_v2.0.0.md"
+      ]
+    },
+    {
+      "edge_id": "E005",
+      "from": "JRY-CAP-LOOP",
+      "relation": "USES",
+      "to": "JRY-WU-PRIMITIVE",
+      "status": "PROPOSED",
+      "source_refs": [
+        "Capability & Execution Loop"
+      ]
+    },
+    {
+      "edge_id": "E006",
+      "from": "JRY-WU-PRIMITIVE",
+      "relation": "PRODUCES",
+      "to": "JRY-EVIDENCE-LEDGER",
+      "status": "PROPOSED",
+      "source_refs": [
+        "WORK_UNIT_PROTOCOL.md"
+      ]
+    },
+    {
+      "edge_id": "E007",
+      "from": "SAEQE-ROOT",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "BOUNDARY_ONLY",
+      "source_refs": [
+        "PROJECT_CHARTER_v0.2.0.md"
+      ]
+    },
+    {
+      "edge_id": "E008",
+      "from": "JRY-PROJ-007",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "DOP_JARYAN_0.1.1/docs/PRODUCT_BRIEF.md"
+      ]
+    },
+    {
+      "edge_id": "E009",
+      "from": "JRY-PROJ-007",
+      "relation": "RELATED_TO",
+      "to": "EXP-KIT-ROOT",
+      "status": "PROPOSED",
+      "source_refs": [
+        "DOP_JARYAN_0.1.1/docs/EXPERIENCE_KIT_CONTRACT.md"
+      ]
+    },
+    {
+      "edge_id": "E010",
+      "from": "JRY-MOD-001",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN_Multi_App_Commander_Vertical_Slice_0.1.0/modules/multi_app_commander/README_FA.md",
+        "ADR-MAC-001"
+      ]
+    },
+    {
+      "edge_id": "E011",
+      "from": "JRY-PROJ-008",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN-Independence-Core-v0.2-Hardened-Bundle.zip indexed README and PRODUCT.md"
+      ]
+    },
+    {
+      "edge_id": "E012",
+      "from": "JRY-PROJ-009",
+      "relation": "RELATED_TO",
+      "to": "JRY-PROJ-001",
+      "status": "PROPOSED",
+      "source_refs": [
+        "JARYAN_Enterprise_Fusion_v0.4.0.zip indexed README and ARCHITECTURE.md"
+      ]
+    }
   ]
 }
