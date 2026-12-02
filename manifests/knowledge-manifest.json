@@ -1,5 +1,5 @@
 {
-  "manifest_version": "0.3.0",
+  "manifest_version": "0.4.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
@@ -25,13 +25,13 @@
     "jaryan_fileforge.py",
     "JARYAN_Universal_Workbench_0.1.0.sha256",
     "03_JARYAN_V8.zip (444 entries; ZIP integrity PASS)",
-    "JARYAN_Universal_Workbench_0.1.0.zip (71 entries; SHA-256 verified against historical listing; ZIP integrity PASS)",
-    "JARYAN_V8_Master_Integration_Bundle_0.1.0.zip (29 entries; verifier PASS; 9 tests PASS)",
+    "JARYAN_Universal_Workbench_0.1.0.zip (71 entries; SHA-256 verified; ZIP integrity PASS; Node tests 8/8 PASS)",
+    "JARYAN_V8_Master_Integration_Bundle_0.1.0.zip (29 entries; verifier PASS; Python tests 9/9 PASS)",
     "JARYAN_V8_Canonical_Repository_Staging_0.1.0.zip (263 entries; ZIP integrity PASS)",
     "JARYAN_ZERO_v0.1.0.zip and v0.2.0.zip (ZIP integrity PASS)",
-    "JARYAN_3D_Workbench_0.1.1.zip (13 entries; ZIP integrity PASS)",
+    "JARYAN_3D_Workbench_0.1.1.zip (13 entries; ZIP integrity PASS; Node tests 6/6 PASS)",
     "JARYAN-Capture-Workbench-V1-Full-Handoff-2026-10-07.zip (46 entries; ZIP integrity PASS)",
-    "JARYAN-Character-Studio-Lab-Alpha-Bundle-Pack.zip (5 entries; ZIP integrity PASS)",
+    "JARYAN-Character-Studio-Lab-Alpha-Bundle-Pack.zip (outer and nested ZIP integrity PASS; three nested SHA-256 values match)",
     "ACCEPTANCE-REPORT.md",
     "REPOSITORY_AND_PROJECT_RECOVERY_CATALOG.json (reviewed for boundaries; raw excluded)"
   ],
@@ -54,8 +54,11 @@
     "workbench_0.1.0_node_tests": "PASS 8/8",
     "master_integration_bundle_verifier": "PASS",
     "master_integration_bundle_python_tests": "PASS 9/9",
-    "recovered_zip_integrity": "PASS for all listed packages",
-    "latest_github_actions": "SUCCESS on head ea75e3d79783921b76db66872d5f1518593935be; rerun required after subsequent documentation updates"
+    "3d_workbench_node_tests": "PASS 6/6",
+    "character_studio_nested_sha256": "PASS for 3/3 nested ZIPs",
+    "selected_recovered_zip_integrity": "PASS",
+    "local_git_recovery_fsck": "PASS; one commit, no remote",
+    "latest_github_actions": "SUCCESS run #52 on commit 07ab3fa697bdd764a8f2e5a0d82f58e0fddb98b7; rerun required after this manifest update"
   },
   "evidence_labels": [
     "VERIFIED",
@@ -79,8 +82,10 @@
     "Historical implementation claims are not automatically current.",
     "No application runtime code was implemented in this documentation ingestion.",
     "Graph and vector architecture are specifications/seed data; no production graph or vector database is deployed.",
-    "JARYAN ZERO, 3D Workbench and Capture Workbench runtime/device acceptance remains NOT RUN.",
-    "Character Studio nested package hashes, licenses and builds remain pending.",
+    "JARYAN ZERO browser/device acceptance remains NOT RUN.",
+    "Capture Workbench Android build/device QA remains NOT RUN.",
+    "3D Workbench browser/WebGL and official Khronos glTF validation remain NOT RUN.",
+    "Character Studio license/security/build equivalence review remains pending.",
     "JARYAN V8 8.0.0 ZIP raw bytes could not be materialized in this pass.",
     "Repository identity as runtime source is unresolved."
   ]
