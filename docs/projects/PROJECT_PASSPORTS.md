@@ -1,57 +1,88 @@
 # Project Passports and Portfolio Boundaries
-**ID:** JRY-PORTFOLIO-PASSPORTS-001 · **Version:** 0.3.0
+**ID:** JRY-PORTFOLIO-PASSPORTS-001 · **Version:** 0.4.0
 
 ## Portfolio policy
-A project passport is the identity record for one project. It prevents names, source repositories, artifacts and historical claims from being conflated. These records distinguish recovered source from verified product behavior.
+A passport is the identity record for one project or independently versioned module. It prevents names, source repositories, artifacts and historical claims from being conflated. Recovered code is not automatically canonical or production-ready.
 
 ### JARYAN V8 — Universal Workbench
 - **Project ID:** JRY-PROJ-001
-- **Role:** Canonical JARYAN product direction.
+- **Role:** Canonical product direction; runtime repository unresolved.
 - **Mission:** Convert selected intent into verified, reusable outcomes.
 - **Core capabilities:** Work Units, knowledge infrastructure, capability execution, evidence and handoff.
-- **Repository observed:** metsam-mastem/-JRYAN (public documentation repo; runtime identity unresolved).
-- **Recovered artifacts:** Universal Workbench 0.1.0 source and ZIP; V8 Master Integration Bundle 0.1.0; Canonical Repository Staging 0.1.0; historical local Git recovery snapshot.
-- **Verified here:** first-version Node suite 8/8 PASS; Master Integration verifier PASS and Python suite 9/9 PASS; archive integrity PASS.
+- **Repository observed:** metsam-mastem/-JRYAN (public knowledge/documentation repository).
+- **Recovered artifacts:** Universal Workbench 0.1.0 source and ZIP; V8 Master Integration Bundle 0.1.0; Canonical Repository Staging 0.1.0; local Git recovery snapshot; Multi-App Commander vertical slice.
+- **Verified:** Universal Workbench Node tests 8/8; Master Integration verifier PASS; Python contract tests 9/9; Commander focused tests 12/12.
 - **Not established:** current canonical runtime, Android release, universal platform release, security qualification.
-- **Next proof:** reconcile repository lineage and complete one current vertical Work Unit.
+- **Next proof:** inspect V8 8.0.0 bytes and reconcile repository lineage; complete one current vertical Work Unit.
 
 ### JARYAN ZERO
 - **Project ID:** JRY-PROJ-002
 - **Role:** Mobile/compact workbench prototype.
-- **Recovered artifacts:** v0.1.0 ZIP and v0.2.0 ZIP.
-- **Contents observed:** v0.1.0 contains index.html and README; v0.2.0 contains README and index.html.
-- **v0.2.0 design change:** explicit directional relation engine with relation notes and migration from v0.1 data.
-- **Evidence:** ZIP integrity PASS; README reports static source checks PASS, but browser automation and device QA NOT RUN.
-- **Next proof:** inspect code differences, run browser interaction tests, verify persistence/export/restore, then Android package/device QA.
+- **Recovered:** v0.1.0 and v0.2.0 ZIPs.
+- **Evidence:** ZIP integrity PASS; browser automation and device QA NOT RUN.
+- **Next proof:** compare source, test persistence/export/restore and Android package/device QA.
 
 ### JARYAN 3D Workbench
 - **Project ID:** JRY-PROJ-003
-- **Role:** Asset-to-scene inspection capability prototype.
-- **Recovered artifact:** 0.1.1 source ZIP (13 entries).
-- **Verified:** ZIP integrity PASS; Node tests 6/6 PASS.
-- **Not verified:** browser/WebGL QA, official Khronos validation, CAD fidelity.
-- **Next proof:** browser smoke test, official glTF Validator and geometry fidelity review.
+- **Role:** Asset-to-scene inspection prototype.
+- **Recovered:** 0.1.1 source ZIP.
+- **Verified:** ZIP integrity PASS; Node tests 6/6 PASS; structural GLB checks only.
+- **Not verified:** browser/WebGL, official Khronos validation, CAD fidelity.
+- **Next proof:** browser smoke, official glTF Validator and geometry fidelity review.
 
 ### Character Studio Lab
 - **Project ID:** JRY-PROJ-004
 - **Role:** Character/creative tooling prototype.
-- **Recovered artifact:** Alpha Bundle Pack containing three nested ZIPs and checksum list.
-- **Verified:** outer ZIP and all nested ZIPs pass integrity; all three nested SHA-256 values match included historical checksum list.
+- **Recovered:** Alpha Bundle Pack; nested ZIP integrity and 3/3 SHA-256 matches PASS.
 - **Pending:** license review, source safety scan, build equivalence and Android QA.
-- **Next proof:** inspect source, scan secrets and review licensing.
-
-### Capture Workbench V1
-- **Project ID:** JRY-PROJ-006
-- **Role:** Android capture capability prototype.
-- **Recovered artifact:** Full Handoff 2026-10-07 ZIP (46 entries; Gradle/Kotlin project structure).
-- **State:** ZIP integrity PASS; Android build and device QA NOT RUN.
-- **Next proof:** inspect manifest/permissions, run Gradle build, validate file/audio/video capture and storage behavior on supported devices.
 
 ### FileForge
 - **Project ID:** JRY-PROJ-005
 - **Role:** File processing / artifact pipeline candidate.
-- **Evidence:** jaryan_fileforge.py source previously inspected; current execution and package not verified.
+- **Evidence:** jaryan_fileforge.py previously inspected; current execution/package not verified.
 - **Next proof:** retrieve exact source and tests; inspect security, file handling, CLI and packaging.
+
+### Capture Workbench V1
+- **Project ID:** JRY-PROJ-006
+- **Role:** Android capture capability prototype.
+- **Recovered:** Full Handoff 2026-10-07 ZIP (46 entries; Gradle/Kotlin structure).
+- **State:** ZIP integrity PASS; Android build and device QA NOT RUN.
+- **Next proof:** manifest/permission review, Gradle build, media capture and target-device tests.
+
+### DØP — Living Intelligence Companion
+- **Project ID:** JRY-PROJ-007
+- **Role:** Liquid-native interaction companion in the JARYAN Experience Ecosystem.
+- **Recovered:** DOP_JARYAN_0.1.1_SOURCE_HANDOFF.zip (34 entries).
+- **Verified:** ZIP integrity PASS; JavaScript syntax PASS; browser smoke 29/29 PASS; responsive checks at 9 widths from 320 to 1365 px; no console/page errors.
+- **State:** web prototype only; scripted chat; capture is page-session only; no live AI, persistent storage, Experience Kit sync, native overlay or APK/AAB.
+- **Integration:** Experience Kit interface is a proposal only. No live adapter or canonical API connection has been proven.
+- **Next proof:** decide product ownership and canonical host; inspect current Experience Kit source/API; implement consented local persistence; then Android build and device QA.
+
+### JARYAN Multi-App Commander
+- **Project ID:** JRY-MOD-001
+- **Role:** Separately packaged V8 vertical slice / mission-to-delivery orchestration module.
+- **Recovered:** JARYAN_Multi_App_Commander_Vertical_Slice_0.1.0.zip (67 entries).
+- **Verified:** ZIP integrity PASS; embedded V8 bundle verifier PASS (43 files hashed); focused Commander tests 12/12 PASS.
+- **Implemented behavior evidenced by tests:** capability-based deterministic tool selection, local atomic JSON persistence, append/hash-chained tamper-evident evidence, L0/L1/L2 approval scope and hard Supabase Cloud denial.
+- **Boundary:** planning/evidence module; no automatic external writes, Git push/merge, deploy, cloud DB mutation or remote execution.
+- **Next proof:** reconcile its contracts with canonical V8 Work Unit and HCE schemas; only then propose integration ADR.
+
+### JARYAN Independence Core
+- **Project ID:** JRY-PROJ-008
+- **Role:** Provider-neutral local-first runtime candidate.
+- **Evidence:** Library archive metadata and indexed README/product/security/roadmap content inspected; raw ZIP materialization denied.
+- **Design direction:** capability-first provider optionality, replaceable AI/Git/MCP adapters, local-first execution, user-owned export/import and approval gates.
+- **Status:** source bytes, exact test suite and build NOT RUN in this recovery batch; not declared canonical runtime.
+- **Next proof:** obtain authorized archive bytes, verify checksums, run CI/tests/security review, reconcile with V8 architecture and record owner decision.
+
+### JARYAN Enterprise Fusion
+- **Project ID:** JRY-PROJ-009
+- **Role:** Organization/workflow platform prototype in the JARYAN family.
+- **Evidence:** Library metadata and indexed README, architecture, SAT and MCE manifests inspected; raw ZIP materialization denied.
+- **Design direction:** modular monolith, RTL web UI, local-first IndexedDB/outbox, adapter boundaries, backend policy and portable OfflineHub companion.
+- **Open gates stated in its own manifest:** production IAM/OIDC/WebAuthn, complete tenant/object authorization, DAST, SIEM, multi-user conflict resolution, load/soak and production backup/restore.
+- **Status:** prototype claims are source-reported; no fresh build/test/ZIP integrity claim in this batch.
+- **Next proof:** obtain raw archive, run reproducible build/test, verify authorization and security gates before any deployment claim.
 
 ### SAEQE
 - **Project ID:** SAEQE-ROOT
@@ -62,8 +93,13 @@ A project passport is the identity record for one project. It prevents names, so
 - **Role:** Separate local MVP / platform stream identified in gate review.
 - **Boundary:** Not part of JARYAN runtime by default; no universal release claim.
 
+### Experience Kit
+- **Project ID:** EXP-KIT-ROOT
+- **Role:** Separate capture/knowledge product stream with Alpha/Beta/Gamma lineage.
+- **Boundary:** DØP's adapter is only a contract proposal. No code-level integration is established by this batch.
+
 ## Restricted or pending artifacts
-JARYAN V8 Universal Workbench 8.0.0 ZIP exists in Library metadata but raw-byte materialization was denied in this pass; it is not included in the recovery ZIP. Do not infer equivalence between a package named JARYAN V8 and the 0.1.0 source or the documentation repository.
+JARYAN V8 Universal Workbench 8.0.0 ZIP exists in Library metadata (129,047 bytes), but raw-byte materialization was denied; its content, checksums and relationship to 0.1.0 are UNKNOWN. Enterprise Fusion and Independence Core raw ZIPs were also not materialized. Do not infer equivalence or supersession from filenames alone.
 
 ## Passport update requirements
-Update a passport only with source-backed changes. Include repository, artifact, version, owner, dependencies, license, status, tests, known limitations and next acceptance gate.
+Include stable ID, owner, canonical repository, artifact version/hash, dependencies, license, source provenance, evidence state, tests, known limitations, integration edges and next acceptance gate. Never promote a candidate to canonical without an explicit decision record.
