@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jaryan.dev/schemas/project-dna.schema.json",
+  "title": "JARYAN Project DNA",
+  "type": "object",
+  "required": ["project_id", "name", "identity", "goal", "status"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "name": {"type": "string"},
+    "identity": {"type": "string"},
+    "goal": {"type": "string"},
+    "status": {"enum": ["ACTIVE", "PAUSED", "ARCHIVED", "PROPOSED", "UNKNOWN"]},
+    "canonical_repository": {"type": ["string", "null"]},
+    "accepted_decisions": {"type": "array", "items": {"type": "string"}},
+    "constraints": {"type": "array", "items": {"type": "string"}},
+    "unknowns": {"type": "array", "items": {"type": "string"}},
+    "source_refs": {"type": "array", "items": {"type": "string"}},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}
