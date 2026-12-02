@@ -4,7 +4,8 @@
 **Repository role:** Curated, provenance-aware knowledge and engineering base. Runtime repository identity remains under reconciliation.
 
 ## Start here
-- [Charter v0.2.0](docs/canonical/PROJECT_CHARTER_v0.2.0.md) — expanded project mandate and governance baseline
+- [Charter v0.3.0](docs/canonical/PROJECT_CHARTER_v0.3.0.md) — complete governance baseline; owner ratification pending
+- [Charter v0.2.0](docs/canonical/PROJECT_CHARTER_v0.2.0.md) — prior consolidated version — expanded project mandate and governance baseline
 - [Charter v0.1.0](docs/canonical/PROJECT_CHARTER.md) — initial draft retained for lineage
 - [Knowledge Base Guide](docs/knowledge-base/README.md)
 - [Knowledge Forest](docs/knowledge-base/KNOWLEDGE_FOREST.md)
