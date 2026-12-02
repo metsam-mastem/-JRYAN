@@ -52,3 +52,20 @@ Library semantic search returns ranked matches, not a complete inventory. This b
 5. Keep unrelated project archives and sensitive recovery/account data outside the public JARYAN repository.
 
 Search coverage remains ranked/partial; the library inventory is not proof that all prior conversations or every artifact has been exported.
+
+
+## Recovery Batch 03 — Knowledge, Skills, HCE and Experience Kit
+- Memory Forge Engineering Pack: 29-entry ZIP PASS; three JSON documents parse PASS; Android source inspection found an incomplete file-picker action; build/device NOT RUN.
+- Skill OS v1.0: 67-entry ZIP PASS; 20-skill registry; CLI validator PASS; route PASS; handoff validation PASS.
+- Multiplatform Tools Atlas v0.2.0: 18-entry ZIP PASS; nine JSON files parse; JavaScript syntax PASS; 54 app families, 37 taxonomy nodes, 62 source rows. Browser E2E and device tests NOT RUN.
+- SxC Semantic Compression & Carrier v0.1: 12-entry ZIP PASS; specification/research only; no production implementation; independent project root.
+- HCE Master Package v2.1.0: 12-entry ZIP PASS; 11/11 manifest SHA-256 checks PASS; heuristic scanner has self-matching marker patterns; package not installed/benchmarked.
+- Experience Kit archive: 105-entry ZIP PASS; four nested ZIPs PASS; seven JS syntax checks PASS; two Android manifests XML PASS; four manifest JSON files parse PASS; Gamma backend compileall/test_gamma/test_v09 PASS; end_to_end timed out; APK build/device NOT RUN.
+- DATA_INFRA and KNOWLEDGE_LANGUAGE: partial pilot bundles only; not complete implementations.
+
+## Current high-priority implementation gaps
+1. Memory Forge file picker is not launched; parser/import/restore engine and Android build remain absent.
+2. Skill OS requires schema versioning and stronger automated routing/restore regression tests.
+3. Experience Kit Gamma still needs Android build and target-device tests; end-to-end timeout needs diagnosis.
+4. HCE scanner self-matches its own regex definitions and needs exclusion rules; full schema validation remains separate.
+5. No production graph DB or vector index is deployed. MCE and retrieval contracts remain design/candidate code.
