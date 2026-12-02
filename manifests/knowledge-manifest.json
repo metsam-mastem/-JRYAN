@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.1.0",
+  "product": "JARYAN",
+  "canonical_direction": "JARYAN V8 - Universal Workbench",
+  "repository": "metsam-mastem/-JRYAN",
+  "visibility": "public",
+  "ingestion_status": "INITIAL_CURATED_BATCH",
+  "created_at": "2026-12-03",
+  "sources": [
+    "current-conversation",
+    "personal-context-retrieval",
+    "JARYAN_ALL_PROJECTS_CONTEXT_HANDOFF.md@2026-10-04",
+    "JARYAN_FullStack_Agent_Operating_Manual_1.0_FA.md@2026-10-10",
+    "05_FORGE_BLUEPRINT.md@2026-10-14",
+    "JARYAN_Handbook_v0.1.0.pdf@2026-10-26",
+    "DEPLOYMENT_NOTES.md@2026-10-26",
+    "GATE_REVIEW.md@2026-11-01"
+  ],
+  "evidence_labels": ["VERIFIED", "REPORTED", "INFERRED", "PROPOSED", "UNVERIFIED", "NOT_RUN", "BLOCKED", "PARTIAL"],
+  "privacy_policy": {
+    "exclude_credentials": true,
+    "exclude_private_keys_tokens_passwords": true,
+    "exclude_sensitive_unrelated_personal_data": true,
+    "minimize_personal_context": true
+  },
+  "next_batch_required": true
+}
