@@ -1,5 +1,5 @@
 {
-  "manifest_version": "0.6.0",
+  "manifest_version": "0.7.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
@@ -40,7 +40,14 @@
     "JARYAN_Enterprise_Fusion_v0.4.0.zip (metadata and indexed docs inspected; raw bytes unavailable)",
     "JARYAN_V8_Universal_Workbench_8.0.0.zip (metadata only; raw bytes unavailable)",
     "DOP_JARYAN_0.1.1 docs/PRODUCT_BRIEF.md, ARCHITECTURE.md, EXPERIENCE_KIT_CONTRACT.md, ANDROID_HANDOFF.md, TEST_REPORT_0.1.1.md, ACCEPTANCE.md",
-    "JARYAN Multi-App Commander README_FA.md, HANDOFF_FA.md, TEST_REPORT.md, DECISION_LOG.md and embedded verifier"
+    "JARYAN Multi-App Commander README_FA.md, HANDOFF_FA.md, TEST_REPORT.md, DECISION_LOG.md and embedded verifier",
+    "JARYAN-Memory-Forge-Engineering-Pack.zip (29 entries; ZIP PASS; 3 JSON parse PASS; Android picker intent not launched)",
+    "JARYAN_SKILL_OS_v1_0.zip (67 entries; ZIP PASS; validator PASS; router PASS; handoff validation PASS)",
+    "JARYAN_Multiplatform_Tools_Atlas_v0.2.0.zip (18 entries; ZIP PASS; JSON/JS PASS; 54 app families/37 taxonomy nodes/62 sources)",
+    "JARYAN-SxC-Semantic-Compression-Carrier-v0.1.zip (12 entries; ZIP PASS; independent research spec)",
+    "HCE_Master_Package_v2.1.0.zip (12 entries; ZIP PASS; 11/11 manifest hashes PASS)",
+    "04_EXPERIENCE_KIT.zip (105 entries; outer and 4 nested ZIPs PASS; JS 7/7; XML 2/2; JSON 4/4; Gamma compile/test_gamma/test_v09 PASS; end_to_end TIMEOUT)",
+    "01_DATA_INFRA.zip and 04_KNOWLEDGE_LANGUAGE.zip (8 entries each; PARTIAL_PILOT)"
   ],
   "new_documents": [
     "docs/canonical/PROJECT_CHARTER_v0.2.0.md",
@@ -57,7 +64,9 @@
     "docs/operations/RELEASE_AND_ARCHIVE_PACKAGING_STANDARD.md",
     "docs/roadmap/KNOWLEDGE_COMPLETION_ROADMAP.md",
     "docs/evidence/RECOVERY_BATCH_2026-12-03-02.md",
-    "docs/canonical/PROJECT_CHARTER_v0.3.0.md"
+    "docs/canonical/PROJECT_CHARTER_v0.3.0.md",
+    "docs/canonical/PROJECT_CHARTER_v0.4.0.md",
+    "docs/evidence/RECOVERY_BATCH_2026-12-03-03.md"
   ],
   "verification": {
     "workbench_0.1.0_node_tests": "PASS 8/8",
@@ -71,7 +80,12 @@
     "dop_0_1_1_browser_smoke": "PASS 29/29; 9 responsive widths; zero console/page errors",
     "dop_0_1_1_javascript_syntax": "PASS",
     "multi_app_commander_bundle_verifier": "PASS; 43 files hashed",
-    "multi_app_commander_focused_tests": "PASS 12/12"
+    "multi_app_commander_focused_tests": "PASS 12/12",
+    "memory_forge_json": "PASS 3/3 JSON documents; Android file picker action is incomplete",
+    "skill_os": "PASS validator, route and handoff validation",
+    "multiplatform_tools_atlas": "PASS 9 JSON files and JS syntax; browser E2E NOT RUN",
+    "hce_master_package": "PASS 11/11 manifest SHA-256; placeholder scanner has self-match findings",
+    "experience_kit_gamma": "PASS compileall, test_gamma.py, test_v09.py; end_to_end.py TIMEOUT; Android build/device NOT RUN"
   },
   "evidence_labels": [
     "VERIFIED",
@@ -105,6 +119,11 @@
     "JARYAN V8 8.0.0 artifact metadata is known but source contents and lineage remain UNKNOWN.",
     "DØP Experience Kit adapter is a proposal only; no live integration.",
     "Multi-App Commander is a separately packaged vertical slice; integration into canonical V8 is not approved.",
-    "Charter v0.3.0 is structurally complete; owner ratification is pending."
+    "Charter v0.3.0 is structurally complete; owner ratification is pending.",
+    "Memory Forge Android source has a file-picker button that creates but does not launch the intent.",
+    "Experience Kit Gamma end_to_end.py timed out; no PASS claim.",
+    "HCE placeholder scanner self-matches marker regex definitions; starter is not installed/benchmarked.",
+    "SxC is independent research; no integration approved.",
+    "Experience Kit remains an independent project root."
   ]
 }
