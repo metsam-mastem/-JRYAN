@@ -1,5 +1,5 @@
 # Semantic Retrieval and Vector Index Architecture
-**ID:** JRY-KB-VECTOR-001 · **Version:** 0.1.0 · **Status:** Design specification; vector store not yet deployed
+**ID:** JRY-KB-VECTOR-001 · **Version:** 0.2.0 · **Status:** Design specification; vector store not yet deployed
 
 ## Objective
 Make the knowledge forest searchable through lexical, semantic and graph-based retrieval while preserving citations, source boundaries and access policy.
@@ -47,3 +47,32 @@ Create a golden query set with expected source IDs and relevant passages. Measur
 
 ## Current implementation status
 NOT RUN / NOT DEPLOYED. This document defines a design; it does not claim embeddings, vector database, semantic search API or retrieval benchmarks have been implemented.
+
+
+## Memory Compiler Engine (MCE) alignment
+Recovery Batch 03 surfaced a Memory Forge specification with this deterministic sequence:
+`Register source → Fingerprint/classify → Stream/extract → Normalize → Create knowledge records → Attach provenance → Label certainty → Validate → Compile packs → Emit research gaps`.
+
+The knowledge architecture adopts the following compatible certainty vocabulary:
+- `observed`: directly present in the source or directly measured.
+- `extracted`: parser-derived representation with a source locator.
+- `inferred`: model/rule-derived interpretation; never silently promoted to observed.
+- `unknown`: parser failure, unsupported format, missing source, or unresolved ambiguity.
+
+Recommended canonical memory record fields:
+`id`, `kind`, `title`, `content`, `source_id`, `certainty`, `evidence[]`, `tags[]`, `processing_version`, `created_at`, `sensitivity`.
+
+MCE is a candidate ingestion contract, not an accepted production engine. The recovered Android skeleton's file-picker button does not launch its ACTION_OPEN_DOCUMENT intent. Parser coverage, local persistence, schema migration, resource limits and Android build remain open gates.
+
+## Vector index operational gate
+Before a vector adapter is enabled, it must prove:
+1. source and chunk hash stability across repeated ingestion;
+2. deterministic chunk IDs and duplicate handling;
+3. model/version/dimension compatibility checks;
+4. permission and project-root filtering before nearest-neighbor search;
+5. re-index/rebuild from canonical sources after cache loss;
+6. golden-set retrieval evaluation with source-level citations;
+7. explicit handling of empty, malformed and unsupported input;
+8. no cloud embedding transmission without explicit approval.
+
+Until these tests pass, semantic retrieval remains a design target. JSON graph seeds, MCE schemas and embedding metadata do not constitute a running graph or vector service.
