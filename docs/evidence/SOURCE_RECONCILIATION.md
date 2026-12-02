@@ -1,5 +1,5 @@
 # Source Reconciliation Register
-**ID:** JRY-EV-SOURCE-002 · **Version:** 0.4.0 · **As of:** 2026-12-03
+**ID:** JRY-EV-SOURCE-002 · **Version:** 0.5.0 · **As of:** 2026-12-03
 
 ## Purpose
 Record which source is authoritative for a claim and where historical evidence must not be mistaken for current state. Status is attached to each artifact, not inherited from its filename or project family.
