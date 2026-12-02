@@ -1,5 +1,5 @@
 {
-  "manifest_version": "0.7.0",
+  "manifest_version": "0.8.0",
   "product": "JARYAN",
   "canonical_direction": "JARYAN V8 - Universal Workbench",
   "repository": "metsam-mastem/-JRYAN",
@@ -66,6 +66,8 @@
     "docs/evidence/RECOVERY_BATCH_2026-12-03-02.md",
     "docs/canonical/PROJECT_CHARTER_v0.3.0.md",
     "docs/canonical/PROJECT_CHARTER_v0.4.0.md",
+    "docs/evidence/RECOVERY_BATCH_2026-12-03-03.md",
+    "docs/canonical/PROJECT_CHARTER_v0.4.0.md",
     "docs/evidence/RECOVERY_BATCH_2026-12-03-03.md"
   ],
   "verification": {
@@ -76,7 +78,7 @@
     "character_studio_nested_sha256": "PASS for 3/3 nested ZIPs",
     "selected_recovered_zip_integrity": "PASS",
     "local_git_recovery_fsck": "PASS; one commit, no remote",
-    "latest_github_actions": "SUCCESS run #71 on commit 4df526ea6cd62f0babe4979c6f1fa946d9d6d588; new run required after this manifest/README update",
+    "latest_github_actions": "SUCCESS run #99 on commit 9d50cfa8b8a3ae846f10aea7cb61b207ccf79146; rerun required after passport/source/README version updates",
     "dop_0_1_1_browser_smoke": "PASS 29/29; 9 responsive widths; zero console/page errors",
     "dop_0_1_1_javascript_syntax": "PASS",
     "multi_app_commander_bundle_verifier": "PASS; 43 files hashed",
@@ -85,7 +87,8 @@
     "skill_os": "PASS validator, route and handoff validation",
     "multiplatform_tools_atlas": "PASS 9 JSON files and JS syntax; browser E2E NOT RUN",
     "hce_master_package": "PASS 11/11 manifest SHA-256; placeholder scanner has self-match findings",
-    "experience_kit_gamma": "PASS compileall, test_gamma.py, test_v09.py; end_to_end.py TIMEOUT; Android build/device NOT RUN"
+    "experience_kit_gamma": "PASS compileall, test_gamma.py, test_v09.py; end_to_end.py TIMEOUT; Android build/device NOT RUN",
+    "knowledge_graph_seed": "PASS 21 nodes, 18 edges; unique IDs, valid endpoints, relations, statuses and source_refs"
   },
   "evidence_labels": [
     "VERIFIED",
