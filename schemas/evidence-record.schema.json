@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jaryan.dev/schemas/evidence-record.schema.json",
+  "title": "JARYAN Evidence Record",
+  "type": "object",
+  "required": ["evidence_id", "work_unit_id", "type", "description", "source", "integrity_status"],
+  "properties": {
+    "evidence_id": {"type": "string"},
+    "work_unit_id": {"type": "string"},
+    "type": {"enum": ["file", "command_output", "test_result", "screenshot", "api_response", "human_observation", "external_reference"]},
+    "description": {"type": "string"},
+    "source": {"type": "string"},
+    "observed_at": {"type": ["string", "null"]},
+    "sha256": {"type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$"},
+    "integrity_status": {"enum": ["VERIFIED", "UNVERIFIED", "NOT_APPLICABLE"]},
+    "supports_criteria": {"type": "array", "items": {"type": "string"}},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

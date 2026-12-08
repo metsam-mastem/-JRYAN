@@ -1,0 +1,13 @@
+work_unit_id: "WU-YYYYMMDD-001"
+records:
+  - evidence_id: "EV-001"
+    type: "file"
+    description: "What this evidence demonstrates"
+    source: "Exact repository path, command, system, or observer"
+    observed_at: "ISO-8601 timestamp or null"
+    sha256: null
+    integrity_status: "UNVERIFIED"
+    supports_criteria:
+      - "AC-01"
+    limitations:
+      - "What this evidence does not prove"

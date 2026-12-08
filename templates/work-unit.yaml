@@ -1,0 +1,41 @@
+id: "WU-YYYYMMDD-001"
+title: "Outcome-oriented title"
+project_id: "JARYAN-V8"
+owner: "human | agent | shared"
+outcome: "Specific observable result"
+current_state: "Evidence-backed description of the current state"
+status: "CANDIDATE"
+priority: "P1"
+
+constraints:
+  - "Known constraint"
+
+unknowns:
+  - "Unknown that could change the plan"
+
+dependencies: []
+
+resource_budget:
+  time_estimate: "unknown"
+  money: "unknown"
+  compute: "low | medium | high | unknown"
+  tools: []
+
+selection_rationale: "Why this is the best next bounded unit"
+
+acceptance_criteria:
+  - id: "AC-01"
+    criterion: "Observable condition"
+    required_evidence: "Exact artifact, test, or observation"
+    mandatory: true
+    result: "NOT RUN"
+
+stop_condition: "Condition that pauses or stops the work"
+out_of_scope: []
+execution_log: []
+evidence_refs: []
+
+learning:
+  estimate_vs_actual: "NOT RECORDED"
+  reusable_learning: []
+  next_decision: "UNDECIDED"
